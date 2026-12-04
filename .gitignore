@@ -1,0 +1,8 @@
+node_modules/
+_pptxbuild/node_modules/
+
+# PowerPoint generado / respaldos (no van a GitHub Pages)
+*.pptx
+
+# Respaldo del video anterior (pesado, no hace falta publicarlo)
+assets/video/demo_anterior_bak.mp4
