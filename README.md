@@ -1,5 +1,7 @@
 # Presentación — Avances de Tesis (3.er seminario) · SMMyE
 
+**En línea:** https://minato97.github.io/tesis-presentacion-smmye/
+
 Presentación en HTML para los avances de tesis de **Ignacio Andrade Salazar** —
 Maestría en Ingeniería de Software, CUValles (UDG). Reutiliza el motor y el
 estilo de `Presentacion_Avances` (2.º semestre) con contenido nuevo.
