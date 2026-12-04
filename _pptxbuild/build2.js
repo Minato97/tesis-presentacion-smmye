@@ -154,13 +154,18 @@ function chipsRow(s, items, x0, y0, opts = {}) {
     cx += w + 0.2;
   });
 
-  bubble(s, "leo", "Oye **EcoFlow**, ¿qué traemos de nuevo en este avance?", { x: 1.7, y: 5.55, w: 4.8, h: 1.0 });
-  bubble(s, "eco", "Un sistema funcionando de verdad, con una demo en video. ¡Vamos a verlo! 🌎", { x: 6.8, y: 5.55, w: 4.8, h: 1.0 });
+  bubble(s, "leo", "Oye **EcoFlow**, ¿qué traemos de nuevo en este avance?", { x: 1.7, y: 5.4, w: 4.8, h: 1.0 });
+  bubble(s, "eco", "Un sistema funcionando de verdad, con una demo en video. ¡Vamos a verlo! 🌎", { x: 6.8, y: 5.4, w: 4.8, h: 1.0 });
 
   const lurl = "https://minato97.github.io/tesis-presentacion-smmye/";
-  s.addShape("roundRect", { x: 3.17, y: 6.8, w: 7.0, h: 0.42, rectRadius: 0.21, fill: { color: "FFFFFF", transparency: 86 }, line: { color: "FFFFFF", width: 0.75 } });
-  s.addText([{ text: "Presentación en línea:  ", options: { color: "E7ECE3" } }, { text: lurl, options: { color: C.sage, bold: true, hyperlink: { url: lurl } } }],
-    { x: 3.17, y: 6.8, w: 7.0, h: 0.42, align: "center", valign: "middle", fontSize: 11.5, fontFace: FONT, isTextBox: true });
+  const surl = "https://smmye.tiraparo.online/invitado/monitoreo-invitado";
+  s.addShape("roundRect", { x: 2.67, y: 6.55, w: 8.0, h: 0.8, rectRadius: 0.16, fill: { color: "FFFFFF", transparency: 86 }, line: { color: "FFFFFF", width: 0.75 } });
+  s.addText([
+    { text: "Presentación en línea:  ", options: { color: "E7ECE3" } },
+    { text: lurl, options: { color: C.sage, bold: true, hyperlink: { url: lurl }, breakLine: true } },
+    { text: "Sistema real (modo invitado):  ", options: { color: "E7ECE3" } },
+    { text: surl, options: { color: C.sage, bold: true, hyperlink: { url: surl } } },
+  ], { x: 2.67, y: 6.55, w: 8.0, h: 0.8, align: "center", valign: "middle", fontSize: 11, fontFace: FONT, lineSpacingMultiple: 1.25, isTextBox: true });
 })();
 
 // =====================================================================
